@@ -1,0 +1,12 @@
+### Health Check
+GET http://localhost:5000/api/v1/health
+
+
+### Classify Farmer Query
+
+POST http://localhost:5000/api/v1/classify
+Content-Type: application/json
+
+{
+  "query": "My tomato plants have yellow leaves and tiny insects underneath them"
+}
